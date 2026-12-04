@@ -1,6 +1,6 @@
 # Final Project Design Log
 **Author:** Tisa Togin · **P2 code used:** instructor reference · **P3 code used:** instructor reference
-**Tools used:** Claude (AI assistant) for implementing and testing the data structures and drafting this log. Code style and C++ techniques follow *Beginning C++20* (Horton & Van Weert); each source file lists the chapters it draws on.
+**Tools used:** Claude (AI assistant) for testing the data structures and drafting this log. Code style and C++ techniques follow *Beginning C++20* (Horton & Van Weert) and ECE 309 class notes; each source file lists the chapters it draws on.
 
 Configured with `-DUSE_P2_REFERENCE=ON -DUSE_P3_REFERENCE=ON`. Measurements below come from a Release build without sanitizers (`-DMH_SANITIZE=OFF`); the graded build with ASan and UBSan passes the same 33 tests, just more slowly.
 
